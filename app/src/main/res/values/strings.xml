@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Glia</string>
+    <string name="welcome_page_1_description">The ambient wellbeing engine that keeps you on track</string>
+    <string name="welcome_page_2_description">Seamlessly integrates with your everyday essentials</string>
+    <string name="welcome_button_start">Start</string>
+</resources>
